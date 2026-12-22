@@ -1,0 +1,22 @@
+:root { --bg: var(--tg-theme-bg-color, #fff); --card: var(--tg-theme-secondary-bg-color, #f2f3f5); --ink: var(--tg-theme-text-color, #15181c);
+  --soft: var(--tg-theme-subtitle-text-color, #69717c); --accent: var(--tg-theme-button-color, #2a7de1); --on-accent: var(--tg-theme-button-text-color, #fff); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.45 -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { padding: 16px 16px 32px; max-width: 720px; margin: 0 auto; }
+h1 { font-size: 21px; line-height: 1.25; margin: 4px 0 12px; }
+p { margin: 0 0 12px; }
+.note, footer { color: var(--soft); font-size: 14px; }
+footer { text-align: center; padding: 0 0 calc(16px + env(safe-area-inset-bottom)); font-size: 12px; }
+button { font: inherit; font-weight: 600; min-height: 48px; padding: 10px 16px; border: 0; border-radius: 12px; background: var(--accent); color: var(--on-accent); width: 100%; }
+button.quiet { background: var(--card); color: var(--ink); font-weight: 500; }
+button:disabled { opacity: .5; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+input { font: inherit; width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid transparent; border-radius: 12px; background: var(--card); color: var(--ink); margin-bottom: 12px; }
+.code { font-size: 44px; font-weight: 700; letter-spacing: .08em; font-variant-numeric: tabular-nums; text-align: center; margin: 24px 0; }
+.row { display: flex; gap: 8px; margin-bottom: 12px; }
+ol { list-style: none; margin: 0; padding: 0; }
+ol button { display: grid; grid-template-columns: 2.4em 1fr; text-align: left; background: none; color: var(--ink); font-weight: 400; border-radius: 0; border-bottom: 1px solid var(--card); padding: 12px 0; }
+ol .number { color: var(--soft); font-variant-numeric: tabular-nums; }
+ol .title { display: block; font-weight: 600; overflow-wrap: anywhere; }
+ol .who { display: block; color: var(--soft); font-size: 14px; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 15px/1.55 -apple-system, "Segoe UI", Roboto, sans-serif; margin: 16px 0; user-select: text; -webkit-user-select: text; }
